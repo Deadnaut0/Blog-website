@@ -76,3 +76,9 @@ article.prose h2.mt-0.mb-0.text-xl {
         88%, 100% { width: 0; }
     }
 }
+
+/* Restore the original Deadnaut header branding */
+.main-menu > a {
+    font-family: font;
+    font-size: 17pt;
+}
