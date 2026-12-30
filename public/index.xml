@@ -9,7 +9,57 @@
     <managingEditor>mazen.elheni@gmail.com (Deadnaut)</managingEditor>
     <webMaster>mazen.elheni@gmail.com (Deadnaut)</webMaster>
     <copyright>Copy, _right?_ 🤔</copyright>
-    <lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Open-Source SDK – Authentication and Discovery Flow Vulnerability</title>
+      <link>http://localhost:1313/achievements/tools-for-humanity-vuln/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <author>mazen.elheni@gmail.com (Deadnaut)</author>
+      <guid>http://localhost:1313/achievements/tools-for-humanity-vuln/</guid>
+      <description></description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/achievements/tools-for-humanity-vuln/feature.gif" />
+    </item>
+    
+    <item>
+      <title>Tools for Humanity – Critical Vulnerability Report (Duplicate)</title>
+      <link>http://localhost:1313/achievements/tools-for-humanity-vuln-copy-1/</link>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <author>mazen.elheni@gmail.com (Deadnaut)</author>
+      <guid>http://localhost:1313/achievements/tools-for-humanity-vuln-copy-1/</guid>
+      <description></description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/achievements/tools-for-humanity-vuln-copy-1/feature.gif" />
+    </item>
+    
+    <item>
+      <title>VoidAuth – Password Change Does Not Revoke Existing OIDC Sessions</title>
+      <link>http://localhost:1313/achievements/voidauth-vuln/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <author>mazen.elheni@gmail.com (Deadnaut)</author>
+      <guid>http://localhost:1313/achievements/voidauth-vuln/</guid>
+      <description></description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/achievements/voidauth-vuln/feature.png" />
+    </item>
+    
+    <item>
+      <title>HatchZip – Archive Extraction Resume-State Tampering</title>
+      <link>http://localhost:1313/achievements/hatchzip-archive-extraction-vuln/</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <author>mazen.elheni@gmail.com (Deadnaut)</author>
+      <guid>http://localhost:1313/achievements/hatchzip-archive-extraction-vuln/</guid>
+      <description></description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/achievements/hatchzip-archive-extraction-vuln/feature.webp" />
+    </item>
+    
+    <item>
+      <title>HatchZip – Default Extraction Directory Traversal</title>
+      <link>http://localhost:1313/achievements/hatchzip-directory-traversal-vuln/</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <author>mazen.elheni@gmail.com (Deadnaut)</author>
+      <guid>http://localhost:1313/achievements/hatchzip-directory-traversal-vuln/</guid>
+      <description></description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/achievements/hatchzip-directory-traversal-vuln/feature.webp" />
+    </item>
     
     <item>
       <title>Pwn &amp; Patch Internship II</title>
